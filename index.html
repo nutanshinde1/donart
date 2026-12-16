@@ -966,5 +966,11 @@ const sEl = document.querySelector('.stats'); if (sEl) sObs.observe(sEl);
 /* ---------- Init ---------- */
 buildG(); initRv();
 </script>
+   <script>
+document.querySelectorAll("img").forEach(img => {
+    img.loading = "lazy";
+    img.decoding = "async";
+});
+</script>
 </body>
 </html>
